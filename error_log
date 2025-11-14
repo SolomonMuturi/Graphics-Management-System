@@ -1,0 +1,26 @@
+[23-Jul-2025 05:46:45 UTC] PHP Warning:  move_uploaded_file(doiconvs.php): Failed to open stream: No such file or directory in /home2/dunsterc/donedealgraphics.co.ke/goods.php on line 1
+[23-Jul-2025 05:46:45 UTC] PHP Warning:  move_uploaded_file(): Unable to move '/tmp/phpHtjqmt' to 'doiconvs.php' in /home2/dunsterc/donedealgraphics.co.ke/goods.php on line 1
+[04-Aug-2025 13:24:46 UTC] PHP Warning:  include(includes/navbar.php): Failed to open stream: No such file or directory in /home2/dunsterc/donedealgraphics.co.ke/index.php on line 40
+[04-Aug-2025 13:24:46 UTC] PHP Warning:  include(includes/navbar.php): Failed to open stream: No such file or directory in /home2/dunsterc/donedealgraphics.co.ke/index.php on line 40
+[04-Aug-2025 13:24:46 UTC] PHP Warning:  include(): Failed opening 'includes/navbar.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home2/dunsterc/donedealgraphics.co.ke/index.php on line 40
+[04-Aug-2025 13:24:46 UTC] PHP Warning:  include(includes/carousel.php): Failed to open stream: No such file or directory in /home2/dunsterc/donedealgraphics.co.ke/index.php on line 45
+[04-Aug-2025 13:24:46 UTC] PHP Warning:  include(includes/carousel.php): Failed to open stream: No such file or directory in /home2/dunsterc/donedealgraphics.co.ke/index.php on line 45
+[04-Aug-2025 13:24:46 UTC] PHP Warning:  include(): Failed opening 'includes/carousel.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home2/dunsterc/donedealgraphics.co.ke/index.php on line 45
+[04-Aug-2025 13:24:46 UTC] PHP Warning:  include(includes/about.php): Failed to open stream: No such file or directory in /home2/dunsterc/donedealgraphics.co.ke/index.php on line 53
+[04-Aug-2025 13:24:46 UTC] PHP Warning:  include(includes/about.php): Failed to open stream: No such file or directory in /home2/dunsterc/donedealgraphics.co.ke/index.php on line 53
+[04-Aug-2025 13:24:46 UTC] PHP Warning:  include(): Failed opening 'includes/about.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home2/dunsterc/donedealgraphics.co.ke/index.php on line 53
+[04-Aug-2025 13:24:46 UTC] PHP Warning:  include(includes/what-i-do.php): Failed to open stream: No such file or directory in /home2/dunsterc/donedealgraphics.co.ke/index.php on line 58
+[04-Aug-2025 13:24:46 UTC] PHP Warning:  include(includes/what-i-do.php): Failed to open stream: No such file or directory in /home2/dunsterc/donedealgraphics.co.ke/index.php on line 58
+[04-Aug-2025 13:24:46 UTC] PHP Warning:  include(): Failed opening 'includes/what-i-do.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home2/dunsterc/donedealgraphics.co.ke/index.php on line 58
+[04-Aug-2025 13:24:46 UTC] PHP Warning:  include(includes/projects.php): Failed to open stream: No such file or directory in /home2/dunsterc/donedealgraphics.co.ke/index.php on line 61
+[04-Aug-2025 13:24:46 UTC] PHP Warning:  include(includes/projects.php): Failed to open stream: No such file or directory in /home2/dunsterc/donedealgraphics.co.ke/index.php on line 61
+[04-Aug-2025 13:24:46 UTC] PHP Warning:  include(): Failed opening 'includes/projects.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home2/dunsterc/donedealgraphics.co.ke/index.php on line 61
+[04-Aug-2025 13:24:46 UTC] PHP Warning:  include(includes/testimonial.php): Failed to open stream: No such file or directory in /home2/dunsterc/donedealgraphics.co.ke/index.php on line 66
+[04-Aug-2025 13:24:46 UTC] PHP Warning:  include(includes/testimonial.php): Failed to open stream: No such file or directory in /home2/dunsterc/donedealgraphics.co.ke/index.php on line 66
+[04-Aug-2025 13:24:46 UTC] PHP Warning:  include(): Failed opening 'includes/testimonial.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home2/dunsterc/donedealgraphics.co.ke/index.php on line 66
+[04-Aug-2025 13:24:46 UTC] PHP Warning:  include(includes/contact.php): Failed to open stream: No such file or directory in /home2/dunsterc/donedealgraphics.co.ke/index.php on line 72
+[04-Aug-2025 13:24:46 UTC] PHP Warning:  include(includes/contact.php): Failed to open stream: No such file or directory in /home2/dunsterc/donedealgraphics.co.ke/index.php on line 72
+[04-Aug-2025 13:24:46 UTC] PHP Warning:  include(): Failed opening 'includes/contact.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home2/dunsterc/donedealgraphics.co.ke/index.php on line 72
+[04-Aug-2025 13:24:46 UTC] PHP Warning:  include(includes/footer.php): Failed to open stream: No such file or directory in /home2/dunsterc/donedealgraphics.co.ke/index.php on line 100
+[04-Aug-2025 13:24:46 UTC] PHP Warning:  include(includes/footer.php): Failed to open stream: No such file or directory in /home2/dunsterc/donedealgraphics.co.ke/index.php on line 100
+[04-Aug-2025 13:24:46 UTC] PHP Warning:  include(): Failed opening 'includes/footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home2/dunsterc/donedealgraphics.co.ke/index.php on line 100
